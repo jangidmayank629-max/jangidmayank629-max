@@ -57,9 +57,9 @@ Every project on this profile represents another step in my AI Engineering journ
 
 ## 📫 Connect With Me
 
-💼 LinkedIn: https://www.linkedin.com/in/YOUR-LINK
+💼 LinkedIn: https://www.linkedin.com/in/mayank-jangid-70b249377
 
-📧 Email: YOUR_EMAIL@gmail.com
+📧 Email: jangidmayank629@gmail.com
 
 ---
 
