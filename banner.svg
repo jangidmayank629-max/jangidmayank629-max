@@ -1,0 +1,70 @@
+<svg width="1000" height="260" viewBox="0 0 1000 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="50%" stop-color="#120e2a"/>
+      <stop offset="100%" stop-color="#1a0f2e"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF"/>
+      <stop offset="100%" stop-color="#B57BFF"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e2a4a" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="260" fill="url(#bg)"/>
+  <rect width="1000" height="260" fill="url(#grid)"/>
+
+  <!-- animated scan line -->
+  <rect x="0" y="0" width="1000" height="2" fill="#00F7FF" opacity="0.5">
+    <animate attributeName="y" values="0;260;0" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;0.1;0.6" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- neural network dots -->
+  <g opacity="0.55">
+    <circle cx="80" cy="60" r="2.5" fill="#00F7FF"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="110" r="2" fill="#B57BFF"><animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="180" r="2.2" fill="#00F7FF"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="920" cy="70" r="2.5" fill="#B57BFF"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="960" cy="150" r="2" fill="#00F7FF"><animate attributeName="opacity" values="1;0.3;1" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="880" cy="200" r="2.3" fill="#B57BFF"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/></circle>
+    <line x1="80" y1="60" x2="140" y2="110" stroke="#00F7FF" stroke-width="0.6" opacity="0.3"/>
+    <line x1="140" y1="110" x2="60" y2="180" stroke="#B57BFF" stroke-width="0.6" opacity="0.3"/>
+    <line x1="920" y1="70" x2="960" y2="150" stroke="#00F7FF" stroke-width="0.6" opacity="0.3"/>
+    <line x1="960" y1="150" x2="880" y2="200" stroke="#B57BFF" stroke-width="0.6" opacity="0.3"/>
+  </g>
+
+  <!-- main title -->
+  <text x="500" y="118" font-family="'Fira Code', 'Courier New', monospace" font-size="52" font-weight="700"
+        fill="url(#neon)" text-anchor="middle" filter="url(#glow)" letter-spacing="4">
+    MAYANK JANGID
+  </text>
+
+  <!-- subtitle -->
+  <text x="500" y="155" font-family="'Fira Code', 'Courier New', monospace" font-size="17"
+        fill="#8fa3c7" text-anchor="middle" letter-spacing="2">
+    AI/ML ENGINEER &#8226; IIT JODHPUR &#8226; SYSTEMS THAT LEARN
+  </text>
+
+  <!-- bottom tag line -->
+  <text x="500" y="195" font-family="'Fira Code', 'Courier New', monospace" font-size="13"
+        fill="#00F7FF" text-anchor="middle" letter-spacing="3" opacity="0.85">
+    &lt; building intelligence, one commit at a time /&gt;
+  </text>
+
+  <!-- corner brackets -->
+  <path d="M 30 30 L 30 55 M 30 30 L 55 30" stroke="#00F7FF" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M 970 30 L 970 55 M 970 30 L 945 30" stroke="#B57BFF" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M 30 230 L 30 205 M 30 230 L 55 230" stroke="#B57BFF" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M 970 230 L 970 205 M 970 230 L 945 230" stroke="#00F7FF" stroke-width="2" fill="none" opacity="0.7"/>
+</svg>
