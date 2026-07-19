@@ -26,7 +26,7 @@ AI/ML Engineer-in-training @ IIT Jodhpur
 Turning coffee into neural networks ☕ → 🧠
 ```
 
-- 🎓 B.Tech student at **IIT Jodhpur**
+- 🎓 BS student at **IIT Jodhpur**
 - 🧠 Deep diving into **Machine Learning & Deep Learning**
 - 🐧 Daily-driving **Linux**
 - 💻 Building real, end-to-end intelligent systems — not just tutorials
@@ -50,7 +50,7 @@ Turning coffee into neural networks ☕ → 🧠
 
 | Phase | Milestone |
 |:---:|:---|
-| 🎓 **Entry** | Joined **IIT Jodhpur** — began B.Tech, first exposure to CS fundamentals |
+| 🎓 **Entry** | Joined **IIT Jodhpur** — began BS, first exposure to CS fundamentals |
 | 🐍 **Foundations** | Python, DSA, and core programming built from the ground up |
 | 🐧 **Systems** | Adopted **Linux** as daily driver — comfortable in the terminal |
 | 🧠 **ML Core** | Started Machine Learning — NumPy, Pandas, scikit-learn, model fundamentals |
@@ -114,49 +114,7 @@ Turning coffee into neural networks ☕ → 🧠
 <tr>
 <td width="50%">
 
-### 🤖 Project One
-**One-line description of what it does and the problem it solves.**
 
-`Python` `TensorFlow` `OpenCV`
-
-[🔗 Repo](#) &nbsp;|&nbsp; [🌐 Demo](#)
-
-</td>
-<td width="50%">
-
-### 🧠 Project Two
-**One-line description of what it does and the problem it solves.**
-
-`PyTorch` `Pandas` `Scikit-learn`
-
-[🔗 Repo](#) &nbsp;|&nbsp; [🌐 Demo](#)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🌍 Project Three
-**One-line description of what it does and the problem it solves.**
-
-`Linux` `Docker` `Bash`
-
-[🔗 Repo](#) &nbsp;|&nbsp; [🌐 Demo](#)
-
-</td>
-<td width="50%">
-
-### 👁 Project Four
-**One-line description of what it does and the problem it solves.**
-
-`Computer Vision` `OpenCV` `Deep Learning`
-
-[🔗 Repo](#) &nbsp;|&nbsp; [🌐 Demo](#)
-
-</td>
-</tr>
-</table>
-</div>
 
 > 💡 Replace the placeholders above with your real repos — send me the details anytime and I'll wire in real GitHub pin-cards instead of text blocks.
 
