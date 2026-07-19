@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=AI+%2F+ML+Engineer+in+Progress;IIT+Jodhpur+%E2%80%A2+Class+of+2028;Building+Intelligent+Systems;Open+Source+%2B+Deep+Learning" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=AI+%2F+ML+Engineer+in+Progress;IIT+Jodhpur+%E2%80%A2+Class+of+2029;Building+Intelligent+Systems;Open+Source+%2B+Deep+Learning" alt="Typing SVG"/>
 
 <a href="https://www.linkedin.com/in/mayank-jangid-70b249377/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:jangidmayank629@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-00F7FF?style=for-the-badge&logo=gmail&logoColor=0a0e17"/></a>
